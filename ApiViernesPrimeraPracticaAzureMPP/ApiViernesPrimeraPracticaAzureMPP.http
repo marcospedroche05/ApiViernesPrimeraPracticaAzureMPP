@@ -1,0 +1,6 @@
+@ApiViernesPrimeraPracticaAzureMPP_HostAddress = http://localhost:5200
+
+GET {{ApiViernesPrimeraPracticaAzureMPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
